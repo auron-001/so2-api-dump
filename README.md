@@ -1,9 +1,9 @@
 # Standoff 2 — API Dump
 
-![version](https://img.shields.io/badge/game-1.1.0-orange)
+![version](https://img.shields.io/badge/game-1.2.0-orange)
 ![protocol](https://img.shields.io/badge/protocol-protobuf-blue)
 
-Дамп клиентского API Standoff 2 (Bolt API), версия игры **1.1.0**. Собран из `Bolt.Api.dll` и `dump.cs` из [IL2CPP-дампа](https://github.com/auron-001/so2-dump).
+Дамп клиентского API Standoff 2 (Bolt API), версия игры **1.2.0**. Собран из `Bolt.Api.dll` и `dump.cs` из [IL2CPP-дампа](https://github.com/auron-001/so2-dump).
 
 ## Содержимое
 
@@ -19,10 +19,10 @@
 
 ## Статистика
 
-- **49** сервисов, **205** методов
-- **23** слушателя, **90** событий
+- **50** сервисов, **206** методов
+- **23** слушателя, **91** событие
 - **44** `.proto`-файла, **1 048** сообщений
-- **3 498** ID скинов и предметов
+- **3 621** ID скинов и предметов
 
 ## Как использовать
 

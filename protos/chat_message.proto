@@ -99,6 +99,7 @@ message SendFriendMsgRequest {
 }
 
 message SendFriendMsgResponse {
+  string msg = 1;
 }
 
 message ReadFriendMsgsRequest {

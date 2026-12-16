@@ -183,7 +183,8 @@ message OnFriendAddedEvent {
 }
 
 message OnFriendRemovedEvent {
-  string friendGpid = 1;
+  string friendGpid = 1 [deprecated = true];
+  .com.axlebolt.bolt.PlayerFriend friend = 2;
 }
 
 message OnFriendAvatarChangedEvent {

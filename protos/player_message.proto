@@ -52,7 +52,7 @@ message PlayInGame {
   string gameVersion = 2;
   string lobbyId = 3;
   .com.axlebolt.bolt.PhotonGame photonGame = 4;
-  string lobbyName = 5;
+  reserved 5;
 }
 
 message PlayerStatus {
@@ -146,14 +146,6 @@ message GetPlayerByIdRequest {
 }
 
 message GetPlayerByIdResponse {
-  .com.axlebolt.bolt.Player player = 1;
-}
-
-message GetPlayerByUidRequest {
-  string uid = 1;
-}
-
-message GetPlayerByUidResponse {
   .com.axlebolt.bolt.Player player = 1;
 }
 

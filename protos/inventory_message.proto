@@ -605,7 +605,8 @@ message SetItemsModificationsByServerRequest {
 
 message SetPlayerItemsModifications {
   string gpid = 1;
-  repeated .com.axlebolt.bolt.ItemModifications items = 2;
+  repeated .com.axlebolt.bolt.ItemModifications sets = 2;
+  repeated .com.axlebolt.bolt.ItemModificationsIncrement increments = 3;
 }
 
 message SetItemsModificationsByServerResponse {
@@ -615,6 +616,12 @@ message SetItemsModificationsByServerResponse {
 message SetPlayerItemsModificationsResult {
   string gpid = 1;
   bool success = 2;
+}
+
+message ItemModificationsIncrement {
+  int32 id = 1;
+  int32 itemDefinitionId = 2;
+  map<string, int64> increments = 3;
 }
 
 message SetInventoryItemPublicityRequest {

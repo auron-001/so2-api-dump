@@ -119,3 +119,8 @@ message OnStatsUpdatedEvent {
   repeated .com.axlebolt.bolt.stats.PlayerStat updatedStats = 1;
   int64 updatedDate = 2;
 }
+
+message OnStatsUpdatedQueueEvent {
+  repeated .com.axlebolt.bolt.stats.PlayerStat updatedStats = 1;
+  int64 updatedDate = 2;
+}
